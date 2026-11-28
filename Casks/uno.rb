@@ -1,6 +1,6 @@
 cask "uno" do
-  version "0.7.1"
-  sha256 "2cf83a7ba7ad34b952cdefa190da74fa494de7237e1b425294fdf28d51b5060b"
+  version "0.7.2"
+  sha256 "ff5fbb426ff9dc4f4ac54742d52240acdc1871d5e0801c7cd872645342fa67e5"
 
   url "https://github.com/officialunofficial/uno-cli/releases/download/uno-cli-v#{version}/uno-cli-darwin-arm64.tar.gz"
   name "Uno CLI"
