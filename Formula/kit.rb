@@ -5,23 +5,23 @@ class Kit < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/officialunofficial/kit/releases/download/v0.11.1/kit-0.11.1-aarch64-apple-darwin.tar.gz"
-      sha256 "c0fccef6453d39a6d43759d5f885d7fa47b4d733fd3518589ac28857df5d5230"
+      url "https://github.com/officialunofficial/kit/releases/download/v0.12.0/kit-0.12.0-aarch64-apple-darwin.tar.gz"
+      sha256 "d26a0ec37eaf525588b73086c26fe2032985ea1fc18de05e389eb3c2dd4fb2ce"
     end
     on_intel do
-      url "https://github.com/officialunofficial/kit/releases/download/v0.11.1/kit-0.11.1-x86_64-apple-darwin.tar.gz"
-      sha256 "f70efa314eeeb4f3831390b376c3963e6cb137861630beaefd606d72f6727f66"
+      url "https://github.com/officialunofficial/kit/releases/download/v0.12.0/kit-0.12.0-x86_64-apple-darwin.tar.gz"
+      sha256 "e0a7d542e5165987f9e2e281a545c238e3cbdfc44eee596f1a451ff8939d6d7c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/officialunofficial/kit/releases/download/v0.11.1/kit-0.11.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3790c007c7d8f71ddc5cd10ead763854578426baddb7281b3518f478012fa59c"
+      url "https://github.com/officialunofficial/kit/releases/download/v0.12.0/kit-0.12.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f86baa1631c28ae9fee10f9d11d775c8dd911dd9623707b9f4efb6adf8f2031f"
     end
     on_intel do
-      url "https://github.com/officialunofficial/kit/releases/download/v0.11.1/kit-0.11.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "abcfb9392ac92d2a75309e960dfe6151f41385ec3d900be826d9181f96cfe016"
+      url "https://github.com/officialunofficial/kit/releases/download/v0.12.0/kit-0.12.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f1a850c4d818b122bbdd78c8e5bd898437ed64c6f545a9c3ff8c6006185a405d"
     end
   end
 
